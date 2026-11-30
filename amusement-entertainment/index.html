@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>SARAS 2026</title>
+
+<link rel="icon" href="../assets/saras-favicon.png?v=6" sizes="any">
+<link rel="icon" type="image/png" href="../assets/saras-favicon.png?v=6">
+<link rel="shortcut icon" href="../assets/favicon.ico?v=6">
+<link rel="apple-touch-icon" href="../assets/saras-favicon.png?v=6">
+<link rel="stylesheet" href="../css/theme.css"><style>
+.artist-programme{margin:28px 0 34px}.programme-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:22px;padding-bottom:16px;border-bottom:1px solid var(--line,#e7ddd3)}.programme-kicker{font-size:.7rem;letter-spacing:.16em;font-weight:700;color:var(--accent,#993786)}.programme-heading h3{margin:7px 0 5px;font-size:clamp(1.35rem,2.4vw,1.9rem)}.programme-heading p{margin:0;color:var(--muted,#777);font-size:.92rem}.programme-count{white-space:nowrap;border:1px solid var(--line,#e7ddd3);border-radius:999px;padding:7px 12px;font-size:.78rem;font-weight:700;color:var(--accent,#993786)}.artist-day{margin:24px 0}.artist-day h4{font-size:1rem;margin:0 0 13px;padding-left:12px;border-left:3px solid var(--accent,#993786)}.artist-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:stretch}.artist-day.single-performance .artist-grid{grid-template-columns:repeat(4,minmax(0,1fr));max-width:none}.artist-day.single-performance .artist-card{max-width:100%}.artist-day.single-performance .artist-card img{height:auto;aspect-ratio:3/4;object-fit:contain}.artist-card{overflow:hidden;border:1px solid var(--line,#e7ddd3);border-radius:14px;background:var(--card,#fff);box-shadow:0 5px 18px rgba(40,20,20,.06);transition:transform .2s,box-shadow .2s}.artist-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(40,20,20,.11)}.artist-card img{display:block;width:100%;aspect-ratio:3/4;object-fit:contain;background:#f3eee8;padding:6px}.artist-info{padding:12px 13px 14px}.artist-info h5{margin:0 0 6px;font-size:.94rem;line-height:1.35}.artist-info p{display:inline-block;margin:0;color:var(--accent,#993786);font-size:.82rem;font-weight:700;background:rgba(153,55,134,.09);padding:5px 9px;border-radius:999px}.artist-card img{cursor:zoom-in}.artist-card{display:flex;flex-direction:column;min-width:0}.artist-card .artist-info{flex:1}.artist-viewer{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(15,12,14,.94)}.artist-viewer.open{display:flex}.artist-viewer figure{margin:0;max-width:min(88vw,1000px);max-height:90vh;display:flex;flex-direction:column;align-items:center;gap:10px}.artist-viewer img{display:block;max-width:100%;max-height:82vh;width:auto;height:auto;object-fit:contain;box-shadow:0 12px 48px rgba(0,0,0,.45);background:#fff}.artist-viewer figcaption{color:#fff;text-align:center;font-size:.95rem}.viewer-btn{position:absolute;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;width:44px;height:44px;border-radius:50%;font-size:26px;line-height:1;cursor:pointer;display:grid;place-items:center}.viewer-close{top:18px;right:18px;font-size:28px}.viewer-prev{left:18px;top:50%;transform:translateY(-50%)}.viewer-next{right:18px;top:50%;transform:translateY(-50%)}.viewer-btn:hover{background:rgba(255,255,255,.25)}@media(max-width:800px){.artist-grid,.artist-day.single-performance .artist-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}@media(max-width:520px){.artist-grid,.artist-day.single-performance .artist-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.artist-info{padding:10px}.artist-info h5{font-size:.82rem}.programme-heading{align-items:flex-start;flex-direction:column}.artist-day h4{font-size:.92rem}}
+
+/* Dedicated small-screen layout: all artist cards stay inside the phone viewport. */
+.artist-programme,.artist-day,.artist-grid,.artist-card,.artist-info{min-width:0;max-width:100%;}
+.artist-grid{grid-template-columns:repeat(4,minmax(0,1fr));}
+.artist-card img{width:100%;max-width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;}
+.artist-info h5{overflow-wrap:anywhere;word-break:normal;}
+.programme-heading>div{min-width:0;}
+.artist-viewer{padding:calc(16px + env(safe-area-inset-top)) calc(12px + env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) calc(12px + env(safe-area-inset-left));}
+.artist-viewer figure{width:100%;max-width:100%;min-width:0;}
+.artist-viewer img{max-width:100%;max-height:76svh;}
+@media(max-width:600px){
+ .artist-programme{margin:18px 0 24px;width:100%;}
+ .programme-heading{display:flex;flex-direction:column;align-items:flex-start;gap:9px;margin-bottom:16px;}
+ .programme-heading h3{font-size:clamp(19px,5.4vw,24px);line-height:1.2;overflow-wrap:anywhere;}
+ .programme-heading p{font-size:13px;line-height:1.45;}
+ .programme-count{white-space:normal;max-width:100%;}
+ .artist-day{margin:19px 0;}
+ .artist-day h4{font-size:14px;line-height:1.35;overflow-wrap:anywhere;}
+ .artist-grid,.artist-day.single-performance .artist-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;width:100%;}
+ .artist-card{width:100%;min-width:0;border-radius:10px;}
+ .artist-card img{display:block;width:100%;height:auto;aspect-ratio:3/4;padding:4px;object-fit:contain;}
+ .artist-info{padding:8px 8px 10px;}
+ .artist-info h5{font-size:12px;line-height:1.3;margin-bottom:6px;overflow-wrap:anywhere;}
+ .artist-info p{font-size:11px;padding:4px 7px;}
+ .artist-day.single-performance .artist-card{grid-column:auto;max-width:100%;}
+ .artist-viewer{padding:calc(58px + env(safe-area-inset-top)) 10px calc(18px + env(safe-area-inset-bottom));}
+ .artist-viewer figure{max-height:80svh;}
+ .artist-viewer img{max-height:70svh;width:auto;}
+ .viewer-btn{width:38px;height:38px;font-size:23px;}
+ .viewer-close{top:calc(10px + env(safe-area-inset-top));right:calc(10px + env(safe-area-inset-right));}
+ .viewer-prev{left:5px;} .viewer-next{right:5px;}
+}
+@media(max-width:360px){.artist-grid,.artist-day.single-performance .artist-grid{grid-template-columns:minmax(0,1fr);} .artist-card{display:grid;grid-template-columns:42% minmax(0,1fr);align-items:center;} .artist-card img{aspect-ratio:3/4;} .artist-info{padding:10px;} }
+</style></head><body>
+<header class="site-header"><div class="brand-row"><div class="brand-title"><div class="eyebrow">Mizoram State Rural Livelihoods Mission</div><h1>12<sup>th</sup> Regional SARAS FAIR, 2026</h1><div class="event-line">
+<div class="event-item"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg><strong>Lammual, Aizawl</strong></div>
+<div class="event-item"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><strong>30 November – 5 December 2026</strong></div>
+</div></div><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><span>Theme</span></button></div></header><main class="wrap"><nav class="tabs" aria-label="SARAS Mela sections">
+<nav class="tabs" aria-label="SARAS Mela sections"><a class="tab active" href="../" aria-current=page><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a><a class="tab " href="../duty-list/" ><svg viewBox="0 0 24 24"><path d="M8 4h8M9 3h6v3H9zM6 5H4v16h16V5h-2M8 11h8M8 15h8M8 19h5"/></svg><span>Duty List</span></a><a class="tab " href="../stalls/" ><svg viewBox="0 0 24 24"><path d="M3 10h18l-2-6H5l-2 6zM4 10v10h16V10M9 20v-6h6v6M3 10a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/></svg><span>Stalls</span></a><a class="tab " href="../participants/" ><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5.5a3 3 0 0 1 0 5.8M18 14c2 .7 3 2.7 3 5"/></svg><span>Participants</span></a><a class="tab " href="../block-coordinators/" ><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Block Coordinators</span></a><a class="tab " href="../lodging/" ><svg viewBox="0 0 24 24"><path d="M3 20V9l9-6 9 6v11M7 20v-7h10v7M10 13v7m4-7v7"/></svg><span>Lodging</span></a><a class="tab " href="../daily-sales/" ><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h17M8 15l4-4 3 2 5-7"/><path d="M16 6h4v4"/></svg><span>Daily Sales</span></a><a class="tab" href="../amusement-entertainment/"><svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="7.2"/><circle cx="12" cy="10" r="1.7"/><path d="M12 2.8v14.4M4.8 10h14.4M6.9 4.9l10.2 10.2M17.1 4.9 6.9 15.1M9 17.5l-2 3.7m8-3.7 2 3.7M7 21.2h10"/><rect x="9.2" y="1.2" width="5.6" height="2.5" rx=".7"/><rect x="2.2" y="7.2" width="2.5" height="5.6" rx=".7"/><rect x="19.3" y="7.2" width="2.5" height="5.6" rx=".7"/><rect x="9.2" y="16.2" width="5.6" height="2.5" rx=".7"/></svg><span>Amusement &amp; Entertainment</span></a><a class="tab " href="../awards/" ><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4M12 13v5m-4 3h8m-6-3h4"/></svg><span>Awards</span></a></nav>
+<section class="panel"><div class="section-head"><div class="section-no">07</div><div><h2>Amusement &amp; Entertainment</h2><p class="sub">Amusement activities, artists, performers and entertainment programme details</p></div></div>
+<section class="artist-programme" aria-labelledby="artistProgrammeTitle">
+  <div class="programme-heading"><div><span class="programme-kicker">LIVE MUSIC · SARAS FAIR 2026</span><h3 id="artistProgrammeTitle">Artists &amp; Performance Schedule</h3><p>Browse the official artist posters in date and performance-time order.</p></div><span class="programme-count">14 performances</span></div>
+  <div class="artist-day">
+    <h4>Monday · 30 November 2026</h4><div class="artist-grid">
+      <article class="artist-card"><img src="../assets/artists/emmanuel-lalremruata.jpg" alt="Emmanuel Lalremruata official performance poster"><div class="artist-info"><h5>Emmanuel Lalremruata</h5><p>11:30 AM</p></div></article>
+      <article class="artist-card"><img src="../assets/artists/kimkima.jpg" alt="Kimkima official performance poster"><div class="artist-info"><h5>Kimkima</h5><p>7:00 PM</p></div></article>
+      <article class="artist-card"><img src="../assets/artists/young-fella.jpg" alt="Young Fella official performance poster"><div class="artist-info"><h5>Young Fella</h5><p>8:00 PM</p></div></article>
+    </div>
+  </div>
+  <div class="artist-day">
+    <h4>Tuesday · 1 December 2026</h4><div class="artist-grid">
+      <article class="artist-card"><img src="../assets/artists/soaltee-band.jpg" alt="Soaltee Band official performance poster"><div class="artist-info"><h5>Soaltee Band</h5><p>7:00 PM</p></div></article>
+      <article class="artist-card"><img src="../assets/artists/siampuii-ralte.jpg" alt="Siampuii Ralte official performance poster"><div class="artist-info"><h5>Siampuii Ralte</h5><p>8:00 PM</p></div></article>
+    </div>
+  </div>
+  <div class="artist-day">
+    <h4>Wednesday · 2 December 2026</h4><div class="artist-grid">
+      <article class="artist-card"><img src="../assets/artists/yugen.jpg" alt="Yugen official performance poster"><div class="artist-info"><h5>Yugen</h5><p>7:00 PM</p></div></article>
+      <article class="artist-card"><img src="../assets/artists/taitea.jpg" alt="Taitea official performance poster"><div class="artist-info"><h5>Taitea</h5><p>8:00 PM</p></div></article>
+    </div>
+  </div>
+  <div class="artist-day">
+    <h4>Thursday · 3 December 2026</h4><div class="artist-grid">
+      <article class="artist-card"><img src="../assets/artists/nanaua-hmar.jpg" alt="Nanaua Hmar official performance poster"><div class="artist-info"><h5>Nanaua Hmar</h5><p>7:00 PM</p></div></article>
+      <article class="artist-card"><img src="../assets/artists/bzi-tochhawng.jpg" alt="Bzi Tochhawng official performance poster"><div class="artist-info"><h5>Bzi Tochhawng</h5><p>8:00 PM</p></div></article>
+    </div>
+  </div>
+  <div class="artist-day single-performance">
+    <h4>Friday · 4 December 2026</h4><div class="artist-grid">
+      <article class="artist-card"><img src="../assets/artists/fakna-maicham-bethel-ministry.png" alt="Fakna Maicham and Bethel Ministry official performance poster"><div class="artist-info"><h5>Fakna Maicham – Bethel Ministry</h5><p>7:00 PM</p></div></article>
+    </div>
+  </div>
+  <div class="artist-day">
+    <h4>Saturday · 5 December 2026</h4><div class="artist-grid">
+      <article class="artist-card"><img src="../assets/artists/saka.jpg" alt="Saka official performance poster"><div class="artist-info"><h5>Saka</h5><p>5:00 PM</p></div></article>
+      <article class="artist-card"><img src="../assets/artists/vanlalhlana.jpg" alt="Vanlalhlana official performance poster"><div class="artist-info"><h5>Vanlalhlana</h5><p>6:30 PM</p></div></article>
+      <article class="artist-card"><img src="../assets/artists/david-darlong.jpg" alt="David Darlong official performance poster"><div class="artist-info"><h5>David Darlong</h5><p>7:30 PM</p></div></article>
+      <article class="artist-card"><img src="../assets/artists/mendal.jpg" alt="Mendal official performance poster"><div class="artist-info"><h5>Mendal</h5><p>8:00 PM</p></div></article>
+    </div>
+  </div>
+</section>
+<div class="artist-viewer" id="artistViewer" role="dialog" aria-modal="true" aria-label="Artist poster viewer">
+  <button class="viewer-btn viewer-close" type="button" aria-label="Close image viewer">×</button>
+  <button class="viewer-btn viewer-prev" type="button" aria-label="Previous poster">‹</button>
+  <figure><img id="viewerImage" alt=""><figcaption id="viewerCaption"></figcaption></figure>
+  <button class="viewer-btn viewer-next" type="button" aria-label="Next poster">›</button>
+</div>
+<div class="status" id="sheetStatus">Checking Google Sheet configuration…</div>
+<div class="controls"><input id="sheetSearch" placeholder="Search amusement or entertainment records…" aria-label="Search records"></div>
+<div class="table-wrap"><table id="sheetTable"><thead></thead><tbody><tr><td class="empty">Configure the Amusement &amp; Entertainment GID to display records here.</td></tr></tbody></table></div>
+<p class="muted">This module reads the Amusement &amp; Entertainment tab in your Google Spreadsheet.</p>
+</section></main><footer class="footer">12th Regional SARAS FAIR, 2026 · Lammual, Aizawl</footer>
+<script src="../js/config.js"></script><script src="../js/sheets.js"></script><script src="../js/theme.js"></script><script>
+loadSheetTable("amusement","sheetTable","sheetStatus","sheetSearch");
+(function(){
+  const cards=[...document.querySelectorAll('.artist-card')];
+  const viewer=document.getElementById('artistViewer');
+  const large=document.getElementById('viewerImage');
+  const caption=document.getElementById('viewerCaption');
+  let current=0,previousFocus=null;
+  function show(index){current=(index+cards.length)%cards.length;const img=cards[current].querySelector('img');const name=cards[current].querySelector('h5')?.textContent||img.alt;const time=cards[current].querySelector('.artist-info p')?.textContent||'';large.src=img.src;large.alt=img.alt;caption.textContent=name+(time?' · '+time:'');}
+  function open(index){previousFocus=document.activeElement;show(index);viewer.classList.add('open');document.body.style.overflow='hidden';viewer.querySelector('.viewer-close').focus();}
+  function close(){viewer.classList.remove('open');document.body.style.overflow='';large.removeAttribute('src');if(previousFocus)previousFocus.focus();}
+  cards.forEach((card,index)=>{const img=card.querySelector('img');img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-label','Enlarge '+img.alt);img.addEventListener('click',()=>open(index));img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(index);}});});
+  viewer.querySelector('.viewer-close').addEventListener('click',close);
+  viewer.querySelector('.viewer-prev').addEventListener('click',()=>show(current-1));
+  viewer.querySelector('.viewer-next').addEventListener('click',()=>show(current+1));
+  viewer.addEventListener('click',e=>{if(e.target===viewer)close();});
+  document.addEventListener('keydown',e=>{if(!viewer.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(current-1);if(e.key==='ArrowRight')show(current+1);});
+})();
+</script></body></html>
